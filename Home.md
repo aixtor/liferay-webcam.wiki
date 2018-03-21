@@ -1,10 +1,10 @@
 # **Webcam with Liferay 7**
 
-As there is native support for webcams in modern browsers, it would be great if you could add this feature to the project.
+As there is native support for webcams in modern browsers, it would be great if we could use this feature.
 
 ### **Solution:**
-* This plugin provides mode to access a webcam through a small API directly with JavaScript. 
-* It is possible to capture images from your computer's camera and store the image on the document and media.
+* This plugin provides access of webcam through a API directly with JavaScript. 
+* It is possible to capture images from your computer's camera and use this image on server side.
 
 ### **Steps for easy Configuration:**
 
